@@ -1,0 +1,319 @@
+{
+  "status": 200,
+  "final_url": "https://www.trae.cn/",
+  "title": "TRAE - The Real AI Engineer | TRAE - The Real AI Engineer",
+  "metrics": {
+    "docHeight": 7177,
+    "docWidth": 1440,
+    "sectionCount": 3,
+    "headerCount": 2,
+    "footerCount": 1,
+    "h1Count": 0,
+    "h2Count": 4,
+    "h3Count": 3,
+    "buttonCount": 7,
+    "imgCount": 13,
+    "videoCount": 1,
+    "svgCount": 14,
+    "linkCount": 23,
+    "bodyBg": "rgb(10, 11, 13)",
+    "bodyFont": "Inter",
+    "bodyColor": "rgb(245, 249, 254)",
+    "htmlClass": "",
+    "textContent": "产品\n企业版\n定价\n文档\n更新日志\n社区\n创造力大赛\nHot\n登录\n下载中心\nTRAE\n智能无限，协作无间\n\nTRAE Work：全新上线的智能工作助手\n\nTRAE IDE：你的专属 AI 开发工程师\n\n下载 TRAE Work\n下载 TRAE IDE\nTRAE Work 网页版\n全新 TRAE Work\n桌面端、网页版和移动端全量上线\n即刻探索 TRAE Work\nTRAE 为你解锁\n全新可能\n[00]\n[01]\n[02]\n[03]\n全场景提效，释放你的生产力潜能\n支持 AI Coding Agent ，流畅推动每一步开发\n兼容双重开发模式，自由切换代码编程与自然语言对话\n开放智能体生态，一切围绕解决问题\nTRAE 覆盖从编码、调试到测试、重构、部署等多类开发任务，支持代码续写、文档生成、逻辑审查与结构优化等，适配多种日常开发场景，帮助开发者减少重复操作，专注核心创新。\nTRAE 内置的 SOLO 模式，配备专属 Coding Agent，可理解目标、规划任务并调度工具，独立推进各阶段开发工作。从自然语言输入到可执行产出，帮助你高效完成开发任务。\nTRAE 不仅将 AI 集成进 IDE，也让 AI 使用更多开发工具。TRAE 目前拥有双重开发模式，IDE 模式保留原有流程，控制感更强；SOLO 模式让 AI 主导任务，自动推进开发任务。你可根据任务需求自由切换，始终游刃有余。\n可自动拆分复杂任务，带来流畅交付体验。也支持独立创建 Agent 并分享到市场，像插件一样灵活组合智能体，适配不同开发需求。\n智能 IDE，将 AI 融入你的工作流\n\nTRAE 旗下的 AI IDE 产品，以智能生产力为核心，灵活适配你的开发节奏，与你默契协作，共同实现高效、高质的项目交付。\n\n自定义智能体，\n构建专属团队\nTRAE 推出全新可自由配置的智能体体系，打造开放的智能体生态。你可以根据需求灵活定义工具、技能和任务逻辑，轻松构建专属的 AI 智能体团队。无论何种职业，TRAE，让 AI 真正为你所用。\n工具自由装配，\n拓展能力边界\nTRAE IDE 支持多种外部工具的无缝集成，让你的智能体根据个人需求灵活调用工具，打造独一无二的任务执行能力。通过 MCP（Model Context Protocol），你可以赋予智能体专属的外部资源调用能力，根据自己的使用场景和目标，精细化打磨 AI 的能力边界。\n更多上下文，\n更符合个人偏好\nTRAE 的理解能力全面升级，不仅可以理解代码仓库、终端信息等 IDE 内信息，还支持更多类型的外部信息理解，你可以联网搜索、上传文档集。更重要的是，你还可以配置自己的 AI 工作规则（TRAE Rules），让 AI 真正融入你的工作流，按照你的需求执行定制化任务。\nCue 全新升级，\n实现智能预测\n基于优化模型实现精准续写，智能感知仓库上下文与编辑轨迹，自动预测下一改动点。点击 Tab 键即可实现快速跳转并应用建议，提供多行编辑建议与直观 diff 对比，从代码优化到意图预判，让开发行云流水。\n隐私与安全\n\n我们始终致力于保护用户的隐私与数据安全，坚持“本地优先”和“最小化数据收集” 的原则。\n\n数据隐私保护\n\n代码文件默认保存在用户本地设备。为生成索引，文件可能会被临时上传以计算嵌入。处理完成后，所有明文数据将被删除。你也可以通过隐私模式或忽略功能来限制数据的使用。\n\n安全访问控制\n\n通过严格的访问权限管理和加密传输机制，防止未经授权的访问，降低安全风险。\n\n区域化部署\n\n用户数据与服务基础设施依据账号归属地进行存储与部署，并通过隔离机制满足当地数据法规的合规要求。\n\nTRAE IDE\n先一步体验未来\n下载\n服务条款\n用户协议\n隐私协议\n社区与文档\n开发者社区\n文档\n更新日志\n联系我们\n建议反馈\n企业咨询热线 400-034-7888\n企业采购咨询\n© 2025 北京引力弹弓科技有限公司版权所有\n京公网安备11010802046042号\n京ICP备2024062284号-13\n北京引力弹弓科技有限公司｜营业执照\n北京市海淀区北三环西路甲23号院\n回到顶部\n关注微信公众号\n下载 TRAE 移动端",
+    "sections": [
+      {
+        "tag": "SECTION",
+        "classes": "container-wK63uw",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "w": 1440,
+          "h": 836
+        },
+        "text": "TRAE\n智能无限，协作无间\n\nTRAE Work：全新上线的智能工作助手\n\nTRAE IDE：你的专属 AI 开发工程师\n\n下载 TRAE Work\n下载 TRAE IDE\nTRAE Work 网页版",
+        "childCount": 1,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "classes": "container-RpXtnx",
+        "rect": {
+          "x": 0,
+          "y": 2269,
+          "w": 1440,
+          "h": 836
+        },
+        "text": "TRAE 为你解锁\n全新可能\n[00]\n[01]\n[02]\n[03]\n全场景提效，释放你的生产力潜能\n支持 AI Coding Agent ，流畅推动每一步开发\n兼容双重开发模式，自由切换代码编程与自然语言对话\n开放智能体生态，一切围绕解决问题\nTRAE 覆盖从编码、调试到测试、重构、部署等多类开发任务，支持代码续写、文档生成、逻辑审查与结构优化等，适配多种日常开发场景，帮助开发者减少重复操作，专注核心创新。\nTRAE 内置的 SOLO 模式，配备专属 Coding Agent，可理解目标、规划任务并调度工具，独立推进各阶段开发工作。从自然语言输入到可执行产出，帮助你高效完成开发任务。\nTRAE 不仅将 AI 集成进 IDE，也让 AI 使用更多开发工具。TRAE 目前拥有双重开发模式，IDE 模式保留原有流程，控制感更强；SOLO 模式让 AI 主导任务，自动推进开发任务。你可根据任务需",
+        "childCount": 1,
+        "bg": "rgb(18, 19, 20)"
+      },
+      {
+        "tag": "SECTION",
+        "classes": "embla-xk8gIC",
+        "rect": {
+          "x": 0,
+          "y": 4541,
+          "w": 1440,
+          "h": 785
+        },
+        "text": "自定义智能体，\n构建专属团队\nTRAE 推出全新可自由配置的智能体体系，打造开放的智能体生态。你可以根据需求灵活定义工具、技能和任务逻辑，轻松构建专属的 AI 智能体团队。无论何种职业，TRAE，让 AI 真正为你所用。\n工具自由装配，\n拓展能力边界\nTRAE IDE 支持多种外部工具的无缝集成，让你的智能体根据个人需求灵活调用工具，打造独一无二的任务执行能力。通过 MCP（Model Context Protocol），你可以赋予智能体专属的外部资源调用能力，根据自己的使用场景和目标，精细化打磨 AI 的能力边界。\n更多上下文，\n更符合个人偏好\nTRAE 的理解能力全面升级，不仅可以理解代码仓库、终端信息等 IDE 内信息，还支持更多类型的外部信息理解，你可以联网搜索、上传文档集。更重要的是，你还可以配置自己的 AI 工作规则（TRAE Rules），让 AI 真正融入你的工作流，按照你",
+        "childCount": 3,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "classes": "main_section-_9aqW8",
+        "rect": {
+          "x": 32,
+          "y": 661,
+          "w": 723,
+          "h": 207
+        },
+        "text": "TRAE\n智能无限，协作无间",
+        "childCount": 1,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "classes": "second_section-i2CSis",
+        "rect": {
+          "x": 755,
+          "y": 661,
+          "w": 653,
+          "h": 207
+        },
+        "text": "TRAE Work：全新上线的智能工作助手\n\nTRAE IDE：你的专属 AI 开发工程师\n\n下载 TRAE Work\n下载 TRAE IDE\nTRAE Work 网页版",
+        "childCount": 1,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "H2",
+        "classes": "section_title-R84r2q",
+        "rect": {
+          "x": 506,
+          "y": 1000,
+          "w": 428,
+          "h": 67
+        },
+        "text": "全新 TRAE Work",
+        "childCount": 1,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "classes": "section_desc-wDQlxR",
+        "rect": {
+          "x": 585,
+          "y": 1091,
+          "w": 270,
+          "h": 29
+        },
+        "text": "桌面端、网页版和移动端全量上线",
+        "childCount": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "classes": "flex flex-col gap-3 screen-m:gap-4 screen-l:gap-6 py-[60px] screen-m:py-[80px] screen-l:py-[100px] s",
+        "rect": {
+          "x": 0,
+          "y": 4193,
+          "w": 1440,
+          "h": 349
+        },
+        "text": "智能 IDE，将 AI 融入你的工作流\n\nTRAE 旗下的 AI IDE 产品，以智能生产力为核心，灵活适配你的开发节奏，与你默契协作，共同实现高效、高质的项目交付。",
+        "childCount": 2,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "H2",
+        "classes": "section_title-R84r2q",
+        "rect": {
+          "x": 319,
+          "y": 4293,
+          "w": 802,
+          "h": 67
+        },
+        "text": "智能 IDE，将 AI 融入你的工作流",
+        "childCount": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "classes": "section_desc-wDQlxR",
+        "rect": {
+          "x": 380,
+          "y": 4384,
+          "w": 680,
+          "h": 58
+        },
+        "text": "TRAE 旗下的 AI IDE 产品，以智能生产力为核心，灵活适配你的开发节奏，与你默契协作，共同实现高效、高质的项目交付。",
+        "childCount": 1,
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "fonts": [
+      "Inter",
+      "\"JetBrains Mono\""
+    ],
+    "bgColors": [
+      "rgba(237, 239, 242, 0.08)",
+      "rgb(50, 240, 140)",
+      "rgb(10, 11, 13)",
+      "rgb(0, 0, 0)",
+      "rgb(18, 19, 20)",
+      "rgb(23, 26, 28)",
+      "rgba(237, 239, 242, 0.18)",
+      "rgba(255, 255, 255, 0.18)",
+      "rgba(237, 239, 242, 0.13)",
+      "rgba(237, 239, 242, 0.04)",
+      "rgba(0, 0, 0, 0.5)"
+    ],
+    "textColors": [
+      "rgb(245, 249, 254)",
+      "rgb(166, 170, 181)",
+      "rgb(10, 11, 13)",
+      "rgb(120, 125, 135)"
+    ],
+    "images": [
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/value-01.2d9f646e.png",
+        "alt": "全场景提效，释放你的生产力潜能",
+        "w": 840,
+        "h": 630,
+        "cls": ""
+      },
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/value-02.72fc3e63.png",
+        "alt": "支持 AI Coding Agent ，流畅推动每一步开发",
+        "w": 1260,
+        "h": 945,
+        "cls": ""
+      },
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/value-03.404b68ec.png",
+        "alt": "兼容双重开发模式，自由切换代码编程与自然语言对话",
+        "w": 840,
+        "h": 631,
+        "cls": ""
+      },
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/value-04.a861e282.png",
+        "alt": "开放智能体生态，一切围绕解决问题",
+        "w": 840,
+        "h": 631,
+        "cls": ""
+      },
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/1-Agent.c0fc9e40.png",
+        "alt": "Carousel slide",
+        "w": 1600,
+        "h": 1026,
+        "cls": ""
+      },
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/2-MCP.0260b037.png",
+        "alt": "Carousel slide",
+        "w": 1600,
+        "h": 1026,
+        "cls": ""
+      },
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/3-Context.2161c792.png",
+        "alt": "Carousel slide",
+        "w": 1600,
+        "h": 1026,
+        "cls": ""
+      },
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/4-Autocomplete.d52abb7a.png",
+        "alt": "Carousel slide",
+        "w": 1600,
+        "h": 1026,
+        "cls": ""
+      },
+      {
+        "src": "data:image/png;base64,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",
+        "alt": "",
+        "w": 253,
+        "h": 252,
+        "cls": ""
+      }
+    ],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "全新 TRAE Work",
+        "fontSize": "56px",
+        "fontWeight": "600",
+        "color": "rgb(245, 249, 254)"
+      },
+      {
+        "tag": "H2",
+        "text": "智能 IDE，将 AI 融入你的工作流",
+        "fontSize": "56px",
+        "fontWeight": "600",
+        "color": "rgb(245, 249, 254)"
+      },
+      {
+        "tag": "H2",
+        "text": "隐私与安全",
+        "fontSize": "56px",
+        "fontWeight": "600",
+        "color": "rgb(245, 249, 254)"
+      },
+      {
+        "tag": "H3",
+        "text": "数据隐私保护",
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "color": "rgb(245, 249, 254)"
+      },
+      {
+        "tag": "H3",
+        "text": "安全访问控制",
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "color": "rgb(245, 249, 254)"
+      },
+      {
+        "tag": "H3",
+        "text": "区域化部署",
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "color": "rgb(245, 249, 254)"
+      },
+      {
+        "tag": "H2",
+        "text": "TRAE IDE\n先一步体验未来",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(245, 249, 254)"
+      }
+    ]
+  },
+  "assets": {
+    "favicons": [
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/favicon.png"
+    ],
+    "ogImages": [],
+    "cssLinks": [
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/css/main.9e71980f.css",
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/css/async/32187.591e0ae2.css",
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/css/async/43709.5e82a90b.css",
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/css/async/59285.5213b44e.css",
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/css/async/29297.157c7f86.css",
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/css/async/84356.1db3a896.css",
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/css/async/page.106a4002.css",
+      "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/css/async/66886.b72ab4c9.css"
+    ],
+    "fontLinks": [],
+    "videos": [
+      {
+        "src": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/solo_mobile_launch_cn.mp4",
+        "poster": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/static/image/solo-placeholder.7bfbd233.png"
+      }
+    ]
+  }
+}
